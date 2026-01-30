@@ -1,0 +1,60 @@
+body {
+    font-family: Trebuchet MS, sans-serif;
+    margin: 0;
+}
+
+#container {
+    width: 90%;
+    margin: auto;
+    background-color: #C5CAE9;
+    height: 600px;
+}
+
+#lewy {
+    float: left;
+    width: 30%;
+    padding: 20px;
+}
+
+#srodek {
+    float: left;
+    width: 30%;
+    height: 300px;
+    background-color: #9FA8DA;
+    padding: 20px;
+}
+
+#prawy {
+    float: left;
+    width: 30%;
+    height: 300px;
+    background-color: #7986CB;
+    padding: 20px;
+}
+
+.opona {
+    background-color: #9FA8DA;
+    margin: 40px;
+    border: 2px dotted #283593;
+    border-radius: 30px;
+    padding: 10px;
+}
+
+img {
+    float: left;
+    margin-right: 20px;
+}
+
+h2 {
+    text-align: center;
+    margin: 0;
+    padding: 15px;
+}
+
+#stopka {
+    clear: both;
+    background-color: #283593;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
